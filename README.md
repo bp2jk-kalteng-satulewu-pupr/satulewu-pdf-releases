@@ -6,6 +6,10 @@ Alat PDF offline untuk pegawai BP2JK Wilayah Kalimantan Tengah. Repositori ini h
 
 **[Unduh versi terbaru](https://github.com/bp2jk-kalteng-satulewu-pupr/satulewu-pdf-releases/releases/latest)**: pilih `SatuLewuPDF-Setup-X.Y.Z-x64.exe` di bagian Assets. Tidak perlu akun GitHub.
 
+## Panduan
+
+**[Buku panduan SatuLewu PDF (PDF, 1 MB)](Panduan-SatuLewu-PDF.pdf)**: langkah bergambar untuk setiap alat, pengaturan, pembaruan, dan masalah umum. Panduan yang sama ikut terpasang di aplikasi: klik **Panduan** di kanan bawah atau tekan F1.
+
 ## Fitur
 
 - Gabung, pisah, ambil, dan putar halaman PDF
@@ -18,6 +22,7 @@ Alat PDF offline untuk pegawai BP2JK Wilayah Kalimantan Tengah. Repositori ini h
 - Menu klik kanan di File Explorer, area notifikasi, dan buka saat Windows menyala (opsional)
 - Metadata dokumen dihapus otomatis dari PDF hasil
 - Riwayat aktivitas lokal yang bisa dimatikan
+- Kolom nama hasil, dan buku panduan bergambar di dalam aplikasi
 
 Dokumen diproses di komputer pengguna dan tidak dikirim ke internet. Koneksi hanya dipakai untuk memeriksa dan mengunduh pembaruan.
 
@@ -39,6 +44,7 @@ Pengguna v1.1.3 ke bawah perlu memasang versi terbaru secara manual satu kali.
 
 | Versi | Perubahan utama |
 |---|---|
+| 1.4.1 | Buku panduan (tombol Panduan dan F1), sambutan pertama kali, kolom Nama hasil, pratinjau Putar sesuai arah |
 | 1.4.0 | Atur halaman, Kompres PDF, pratinjau zoom, proses banyak file, nama hasil dari file asli, hapus metadata |
 | 1.3.1 | Tombol dan tabel baru, dialog konfirmasi, teks antarmuka lebih jelas, splash lebih pelan |
 | 1.3.0 | Splash baru, ikon sidebar, tarik dan lepas file, pratinjau halaman, menu klik kanan Explorer, pembaruan otomatis |
