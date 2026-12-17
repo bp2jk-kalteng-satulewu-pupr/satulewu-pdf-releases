@@ -2,14 +2,21 @@
 
 Alat PDF offline untuk pegawai BP2JK Wilayah Kalimantan Tengah. Repositori ini hanya berisi installer. Source code disimpan terpisah.
 
+> **Versi uji coba.** Semua versi 1.x adalah uji coba sebelum rilis resmi. Silakan dipakai untuk pekerjaan harian, dan laporkan kendala atau masukan ke pengelola aplikasi. Rilis resmi akan dimulai dari v1.0.0 yang baru.
+
 **[Unduh versi terbaru](https://github.com/bp2jk-kalteng-satulewu-pupr/satulewu-pdf-releases/releases/latest)**: pilih `SatuLewuPDF-Setup-X.Y.Z-x64.exe` di bagian Assets. Tidak perlu akun GitHub.
 
 ## Fitur
 
 - Gabung, pisah, ambil, dan putar halaman PDF
-- Kompres hasil pindai
+- Atur halaman: seret untuk mengurutkan, putar, dan hapus halaman
+- Kompres PDF (foto diperkecil, teks tetap tajam) dan kompres hasil scan
 - Gambar JPG/PNG ke PDF dan PDF ke JPG
-- Cetak PDF dan pindai ke PDF melalui scanner WIA
+- Proses banyak file sekaligus untuk pisah, putar, kompres, dan ubah ke JPG
+- Pratinjau halaman dengan zoom dan tampilan besar
+- Cetak PDF dan scan ke PDF melalui scanner WIA
+- Menu klik kanan di File Explorer, area notifikasi, dan buka saat Windows menyala (opsional)
+- Metadata dokumen dihapus otomatis dari PDF hasil
 - Riwayat aktivitas lokal yang bisa dimatikan
 
 Dokumen diproses di komputer pengguna dan tidak dikirim ke internet. Koneksi hanya dipakai untuk memeriksa dan mengunduh pembaruan.
@@ -24,7 +31,7 @@ Installer belum memiliki tanda tangan Windows Authenticode, jadi SmartScreen bis
 
 ## Pembaruan
 
-Mulai v1.2.0, aplikasi memeriksa versi baru tiga detik setelah dibuka. Jika ada, klik **Perbarui**. Aplikasi mengunduh installer, memeriksa SHA-256 dan tanda tangan RSA, memasang, lalu membuka kembali dirinya. Jika ada langkah yang gagal, versi lama tetap dipakai.
+Aplikasi memeriksa versi baru tiga detik setelah dibuka. Jika ada, klik **Perbarui**. Aplikasi mengunduh installer, memeriksa SHA-256 dan tanda tangan RSA, memasang, lalu membuka kembali dirinya. Jika ada langkah yang gagal, versi lama tetap dipakai. Dengan **Pasang pembaruan otomatis** menyala di Pengaturan, versi baru dipasang saat aplikasi ditutup.
 
 Pengguna v1.1.3 ke bawah perlu memasang versi terbaru secara manual satu kali.
 
@@ -32,6 +39,9 @@ Pengguna v1.1.3 ke bawah perlu memasang versi terbaru secara manual satu kali.
 
 | Versi | Perubahan utama |
 |---|---|
+| 1.4.0 | Atur halaman, Kompres PDF, pratinjau zoom, proses banyak file, nama hasil dari file asli, hapus metadata |
+| 1.3.1 | Tombol dan tabel baru, dialog konfirmasi, teks antarmuka lebih jelas, splash lebih pelan |
+| 1.3.0 | Splash baru, ikon sidebar, tarik dan lepas file, pratinjau halaman, menu klik kanan Explorer, pembaruan otomatis |
 | 1.2.1 | Notifikasi toast, header dan sidebar baru, pembersihan folder sisa pembaruan |
 | 1.2.0 | Tombol Perbarui satu klik dengan verifikasi tanda tangan |
 | 1.1.3 | Pemeriksaan pembaruan dari GitHub tanpa login |
